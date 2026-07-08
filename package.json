@@ -2,16 +2,32 @@
   "name": "portfolio",
   "version": "0.1.0",
   "private": true,
+  "description": "Portfolio website of Amina Islam Meem - Full Stack Developer & Competitive Programmer",
+  "author": {
+    "name": "Amina Islam Meem",
+    "email": "amina.meem28@gmail.com",
+    "url": "https://github.com/amina-islam-meem"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amina-islam-meem/portfolio.git"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+     "lint": "next lint",
+    "format": "prettier --write \"**/*.{js,jsx,json,md,css,mjs}\"",
+    "type-check": "tsc --noEmit"
   },
   "dependencies": {
+    "chart.js": "^4.5.1",
+    "framer-motion": "^12.42.2",
     "next": "16.2.10",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-chartjs-2": "^5.3.1",
+    "react-dom": "19.2.4",
+    "react-intersection-observer": "^10.0.3"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
